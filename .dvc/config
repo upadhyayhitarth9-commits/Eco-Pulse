@@ -1,0 +1,4 @@
+[core]
+    remote = pratham
+['remote "pratham"']
+    url = gs://ecopulse-pratham-data
